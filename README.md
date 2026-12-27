@@ -20,7 +20,6 @@ Standalone demo showing how to integrate JamsrPay Hosted Checkout safely:
 cd backend
 cp .env.example .env
 # Set JAMSRPAY_API_KEY (apisec_test_* for sandbox, apisec_live_* for production)
-set -a && source .env && set +a
 go run ./cmd/server
 ```
 

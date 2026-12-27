@@ -8,6 +8,7 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/joho/godotenv"
 	"github.com/shopspring/decimal"
 )
 
@@ -38,8 +39,12 @@ type Config struct {
 	TrustProxy     bool
 }
 
-// Load reads and validates configuration from environment variables.
+// Load reads and validates configuration from environment variables (and an optional local .env file).
 func Load() (Config, error) {
+	if err := godotenv.Load(); err != nil && !errors.Is(err, os.ErrNotExist) {
+		return Config{}, fmt.Errorf("failed to load .env file: %w", err)
+	}
+
 	apiKey := strings.TrimSpace(os.Getenv("JAMSRPAY_API_KEY"))
 	if apiKey == "" {
 		return Config{}, errors.New("JAMSRPAY_API_KEY is required")
