@@ -1,0 +1,25 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_8_1636)">
+<rect width="1024" height="1024" rx="512" fill="#FF4E4E"/>
+<mask id="mask0_8_1636" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-512" y="0" width="2048" height="1024">
+<path d="M-512 0L-512 1024L1536 1024V0L-512 0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_8_1636)">
+<path d="M-512.04 0.00488281L-512.04 1024L1535.96 1024V0.00488281L-512.04 0.00488281Z" fill="#001E6D"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M282.991 512.006L-557.83 91.595L-466.241 -91.5837L511.965 397.519L1490.17 -91.5837L1581.76 91.595L740.938 512.006L1581.76 932.416L1490.17 1115.59L511.965 626.492L-466.241 1115.59L-557.83 932.416L282.991 512.006Z" fill="white"/>
+<mask id="mask1_8_1636" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-513" y="0" width="2049" height="1025">
+<path d="M511.96 512.005L1535.96 512.005V1024L511.96 512.005ZM511.96 512.005L511.96 1024L-512.04 1024L511.96 512.005ZM511.96 512.005L-512.04 512.005L-512.04 0.00488281L511.96 512.005ZM511.96 512.005V0.00488281L1535.96 0.00488281L511.96 512.005Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_8_1636)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M359.311 512.004L-542.57 61.064L-481.51 -61.0552L511.96 435.68L1505.43 -61.0552L1566.49 61.064L664.609 512.004L1566.49 962.945L1505.43 1085.06L511.96 588.329L-481.51 1085.06L-542.57 962.945L359.311 512.004Z" fill="#C8102E"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M341.293 341.338V0.00488281L682.627 0.00488281V341.338L1535.96 341.338V682.672L682.627 682.672L682.627 1024H341.293V682.672L-512.04 682.672L-512.04 341.338L341.293 341.338Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M409.56 409.605L409.56 0.00488281L614.36 0.00488281V409.605L1535.96 409.605V614.405L614.36 614.405L614.36 1024H409.56V614.405L-512.04 614.405V409.605L409.56 409.605Z" fill="#C8102E"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_8_1636">
+<rect width="1024" height="1024" rx="512" fill="white"/>
+</clipPath>
+</defs>
+</svg>
